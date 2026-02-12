@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8f1e7;
+  background-image: radial-gradient(#7a7061 1px, transparent 1px);
+  background-size: 25px 25px;
+  color: #4b3f36;
+  overflow: hidden;
+}
+
+.screen {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 1s ease;
+  padding: 40px;
+  text-align: center;
+}
+
+.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  color: #8b5e3c;
+}
+
+p {
+  font-size: 1.2rem;
+  font-style: italic;
+  margin-top: 15px;
+}
+
+.primary-btn,
+.yes-btn,
+.no-btn {
+  padding: 12px 28px;
+  border-radius: 40px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.primary-btn,
+.yes-btn {
+  background-color: #d86f8b;
+  color: white;
+  box-shadow: 0 5px 15px rgba(216, 111, 139, 0.4);
+}
+
+.primary-btn:hover,
+.yes-btn:hover {
+  transform: scale(1.05);
+}
+
+.no-btn {
+  background-color: #b7a89f;
+  color: white;
+  position: relative;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 1.2s ease, transform 1.2s ease;
+  transform: scale(0.95);
+}
+
+.slide p {
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  color: #7a5240;
+}
+
+
+.slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Polaroid effect */
+.slide img {
+  width: 300px;
+  padding: 15px;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  transition: transform 0.6s ease;
+}
+
+/* Fake tape */
+.slide img::before {
+  content: "";
+}
+
+/* Success hearts softer */
+.heart {
+  position: absolute;
+  color: #d86f8b;
+  font-size: 22px;
+  animation: float 6s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh) scale(0.8);
+  }
+  to {
+    transform: translateY(-10vh) scale(1.2);
+  }
+}
+
+.final-sticker {
+  width: 120px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));
+  animation: floatSticker 4s ease-in-out infinite;
+}
+
+@keyframes floatSticker {
+  0% { transform: translateY(0px) rotate(-10deg); }
+  50% { transform: translateY(-15px) rotate(-5deg); }
+  100% { transform: translateY(0px) rotate(-10deg); }
+}

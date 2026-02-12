@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Ti 💘</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Pantalla inicial -->
+  <section id="intro" class="screen active">
+    <h1>Hay algo que quiero preguntarte…</h1>
+    <button id="startBtn" class="primary-btn">Descubrir</button>
+  </section>
+
+  <!-- Slideshow -->
+  <section id="slideshow" class="screen hidden">
+    <div class="slide active">
+      <img src="Foto1.JPG" />
+      
+      <p>Desde que llegaste, todo empezó a sentirse diferente.</p>
+    </div>
+
+    <div class="slide">
+      <img src="Foto2.JPG"/>
+      <p>Contigo entendí que los pequeños momentos lo cambian todo.</p>
+    </div>
+
+    <div class="slide">
+      <img src="Foto3.JPG" />
+      <p>Me inspiras a ser mejor cada día.</p>
+    </div>
+
+    <div class="slide">
+      <img src="Foto4.JPG" />
+      <p>Y hay algo que quiero seguir construyendo contigo…</p>
+    </div>
+  </section>
+
+  <!-- Pregunta final -->
+  <section id="final" class="screen hidden">
+      <img src="https://i.pinimg.com/originals/ef/ba/62/efba62f209ca2cc400e8083212d64472.gif"
+           id="finalSticker"
+           class="final-sticker" />
+
+      <h1>¿Quieres ser mi Valentine?</h1>
+
+      <div class="buttons">
+        <button id="yesBtn" class="yes-btn">Sí, quiero ❤️</button>
+        <button id="noBtn" class="no-btn">No</button>
+      </div>
+    </section>
+
+  <!-- Pantalla éxito -->
+  <section id="success" class="screen hidden">
+    <h1>Sabía que dirías que sí 💘</h1>
+    <p>Prepárate… porque esto apenas empieza.</p>
+    <div id="hearts-container"></div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
