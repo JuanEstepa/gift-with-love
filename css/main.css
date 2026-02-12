@@ -21,7 +21,7 @@ body {
 }
 
 .titulo {
-  margin-bottom: 660px;
+  margin-bottom: 400px;
   max-width: 350px;
   font-family: "Arial Narrow", Arial, sans-serif;
   color: rgba(209, 122, 250,0.8);
@@ -97,7 +97,7 @@ body {
   /* Estilos específicos para dispositivos con un ancho máximo de 600px */
 .flowers {
       font-size: 14px;
-      margin-bottom: 15%;
+      margin-bottom: 0%;
       letter-spacing: 3px;
       transform: scale(1.0);
 }
